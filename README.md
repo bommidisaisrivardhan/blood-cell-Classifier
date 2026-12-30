@@ -1,4 +1,4 @@
-# Blood Cell Classification from Microscopic Images Using Shallow CNN
+# Blood Cell Classification from Microscopic Images Using ResNet-18
 
 ## Project Overview
 
@@ -10,7 +10,7 @@ The system identifies:
 - White Blood Cells (WBC)
 - Platelets
 
-The model uses a Shallow CNN / Deep Learning approach for automated blood cell analysis.
+The model uses a fine-tuned ResNet-18 (deep learning) for automated blood cell analysis.
 
 ---
 
