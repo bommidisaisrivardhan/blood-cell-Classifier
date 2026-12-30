@@ -139,6 +139,27 @@ Result Visualization
 
 ---
 
+## Results
+
+Tested on 945 cells from the 72 test images, which were not used for training:
+
+| Cell | Precision | Recall | Cells |
+|---|---|---|---|
+| Platelets | 1.000 | 0.986 | 69 |
+| RBC | 1.000 | 1.000 | 805 |
+| WBC | 0.986 | 1.000 | 71 |
+
+Accuracy is 99.9% and macro F1 is 0.995. Always answering "RBC" would score 85.2%.
+
+Run `python evaluate.py` to repeat this test.
+
+**Limits:** these numbers are for naming cells that are already cut out of the
+image. Finding and counting cells in a whole image uses simple circle detection.
+It is a prototype and still miscounts: on the same 72 images it counted 195 white
+cells where there are 71.
+
+---
+
 ## Applications
 
 - Medical Laboratories

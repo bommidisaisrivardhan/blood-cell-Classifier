@@ -46,6 +46,8 @@ transform=transforms.Compose([
 
     transforms.Resize((224,224)),
     transforms.ToTensor(),
+    # Same colour scaling as train.py; without it the model misses white cells.
+    transforms.Normalize([0.485,0.456,0.406],[0.229,0.224,0.225]),
 
 ])
 
@@ -146,7 +148,7 @@ def detect_cells(image):
 
         for c in circles[0]:
 
-            x,y,r=c
+            x,y,r=map(int,c)
 
             x1=max(
                 0,
